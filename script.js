@@ -4,7 +4,7 @@
 
 const gifts = [
   {  name: "Peachy",
-    password: "mistletoe",
+    password: "fuzzywuzzy",
     title: "A little reminder ♡",
     date: "December 25, 2026",
     message: `Dear you,
